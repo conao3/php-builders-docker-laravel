@@ -1,7 +1,16 @@
-#+title: php-builders-docker-laravel
 #+author: conao3
 #+date:
 #+options: ^:{}
+
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="php-builders-docker-laravel: A Docker-based Laravel development environment with PHP, Nginx and MySQL" width="880"></p>
+
+#+html: <p align="center"><strong>A Docker-based Laravel development environment with PHP, Nginx and MySQL</strong></p>
+
+#+html: <p align="center"><a href="https://github.com/conao3/php-builders-docker-laravel/stargazers"><img src="https://img.shields.io/github/stars/conao3/php-builders-docker-laravel?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#overview">Overview</a> | <a href="#getting-started">Getting Started</a> | <a href="#development">Development</a> | <a href="#license">License</a></p>
+
+#+html: <h1>php-builders-docker-laravel</h1>
 
 * php-builders-docker-laravel
 
