@@ -1,4 +1,4 @@
-FROM php:8.5-fpm-trixie
+FROM php:8.6-fpm-trixie
 
 SHELL ["/bin/bash", "-oeux", "pipefail", "-c"]
 
